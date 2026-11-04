@@ -1,48 +1,32 @@
-<h1 align="center">Olá, eu sou o José Gabriel! 👋</h1>
+# 🚀 Junior Software Developer | ADS Student
+🇧🇷 Brazil
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEU-USUARIO-GITHUB&color=blue&style=flat-square" alt="Profile views" />
-  <a href="https://linkedin.com/in/seu-usuario"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
-  <a href="mailto:seu-email@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge"/></a>
-</p>
+Sou um **Desenvolvedor Júnior** focado em resolver problemas reais e em construir aplicações eficientes. Atualmente, estou no último período de **Análise e Desenvolvimento de Sistemas (ADS)**, combinando a minha base académica com a prática constante de desenvolvimento e o uso estratégico de **Inteligência Artificial** para otimizar o fluxo de trabalho e depuração de código.
 
 ---
 
-### 🚀 Sobre Mim
-Sou um **Desenvolvedor Júnior** apaixonado por tecnologia, resolução de problemas e criação de soluções eficientes. Atualmente, estou cursando o **último período de Análise e Desenvolvimento de Sistemas (ADS)**, consolidando minha base acadêmica com experiências práticas em desenvolvimento de software.
+## 🌐 Onde me encontrar
 
-* 🎓 Graduando em **Análise e Desenvolvimento de Sistemas** (Último Período).
-* 💻 Atuação focada em desenvolvimento de software e suporte técnico.
-* 🤖 Defensor do uso estratégico de **Inteligências Artificiais** para otimizar fluxos de trabalho, depuração e aceleração de entregas.
-* 📍 Com base em João Pessoa, Paraíba, Brasil.
+[![GitHub](https://img.shields.io/badge/GITHUB-SEU--USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SEU--NOME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-usuario)
+[![Email](https://img.shields.io/badge/EMAIL-ENTRAR_EM_CONTACTO-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@email.com)
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 🧠 O que faço / Competências
+
+* 💾 **Banco de Dados:** Modelação e consultas SQL (Bancos de dados relacionais).
+* 🐍 **Python:** Automação, scripting e lógica de programação básica/intermediária.
+* ☕ **Java:** Fundamentos de Orientação a Objetos e estruturas de dados.
+* 🌐 **Web Front-end:** Construção de páginas modernas e responsivas com HTML5 e CSS3.
+* 🤖 **AI-Assisted Engineering:** Utilização de LLMs e ferramentas de IA para aceleração de código, refatoração e resolução de problemas complexos.
+* 🛠️ **Dev Tools & SO:** Git, GitHub, VS Code, ambientes Linux e Windows.
+
+---
+
+## 📊 Estatísticas do GitHub
 
 <div align="center">
-
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | `Python (Básico)`, `Java (Básico)`, `HTML5`, `CSS3` |
-| **Banco de Dados** | `SQL (MySQL / Relacionais)` |
-| **Produtividade & IA** | `GitHub Copilot`, `ChatGPT / LLMs`, `Prompt Engineering` |
-| **Ferramentas & SO** | `Git`, `GitHub`, `VS Code`, `Linux`, `Windows` |
-
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=dark" alt="Linguagens mais usadas" />
 </div>
-
----
-
-### 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&theme=tokyonight" alt="Top Languages" />
-</div>
-
----
-
-### 🤝 Vamos Conectar?
-
-* 💼 [LinkedIn](https://linkedin.com/in/seu-usuario)
-* ✉️ [E-mail profissional](mailto:seu-email@email.com)
