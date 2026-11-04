@@ -7,9 +7,9 @@ Sou um **Desenvolvedor Júnior** focado em resolver problemas reais e em constru
 
 ## 🌐 Onde me encontrar
 
-[![GitHub](https://img.shields.io/badge/GITHUB-Gabriel55gg-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/Gabriel55gg](https://github.com/Gabriel55gg))
+[![GitHub](https://img.shields.io/badge/GITHUB-Gabriel55gg-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gabriel55gg)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Gabriel--ROdrigues-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-rodrigues-02a73a352/)
-[![Email](https://img.shields.io/badge/EMAIL-ENTRAR_EM_CONTACTO-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gj808494@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-ENTRAR_EM_CONTACTO-D14836?style=for-the-badge&logo=gmail&logoColor=white)](gj808494@gmail.com)
 
 ---
 
