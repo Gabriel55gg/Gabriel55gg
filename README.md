@@ -45,7 +45,7 @@ Sou um **Desenvolvedor Júnior** focado em resolver problemas práticos e constr
 
 ## 📂 Projetos em Destaque
 
-*(Conforme for publicando novos repositórios na faculdade ou pessoais, adicione os links aqui!)*
+
 
 - 🎮 **Projetos em Godot Engine:** Protótipos e jogos focados em mecânicas 2D/3D e lógica interativa.
 - 💻 **Aplicações Web:** Sites e interfaces desenvolvidos com HTML5 e CSS3 focados em responsividade e design limpo.
